@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "173932346603",
+    "firebase_url": "https://fir-series-a1c6f-default-rtdb.firebaseio.com",
+    "project_id": "fir-series-a1c6f",
+    "storage_bucket": "fir-series-a1c6f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:173932346603:android:2e068696ba6a2ee9d352ae",
+        "android_client_info": {
+          "package_name": "com.example.travelbuddy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "173932346603-2ecvofeootpnkseij2n8fsgboh4j7bri.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.travelbuddy",
+            "certificate_hash": "7c48f1e239f4e65a7d4c7972c6c609d31e9672e0"
+          }
+        },
+        {
+          "client_id": "173932346603-fep0h3p6qhibf9rq99vfn51u1j01nt0a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBe3xLlk4h6sCpobjgIMpo6IaUdnCvX7dA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "173932346603-fep0h3p6qhibf9rq99vfn51u1j01nt0a.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "173932346603-5lt2pm9n692e3jlol0lgv753knbjv3h4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.travelbuddy"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
